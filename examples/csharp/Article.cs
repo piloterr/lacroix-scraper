@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.la-croix.com/Monde/Ameriques/Le-Bresil-pays-secoue-affaires-corruption");
+    "query=" + Uri.EscapeDataString("https://www.la-croix.com/international/etats-unis-cuba-retour-sur-les-dates-clefs-d-un-siecle-de-tensions-20260226");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/lacroix/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

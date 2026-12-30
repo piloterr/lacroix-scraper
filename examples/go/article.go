@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.la-croix.com/Monde/Ameriques/Le-Bresil-pays-secoue-affaires-corruption")
+	params.Set("query", "https://www.la-croix.com/international/etats-unis-cuba-retour-sur-les-dates-clefs-d-un-siecle-de-tensions-20260226")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/lacroix/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

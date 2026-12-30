@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.la-croix.com/Monde/Ameriques/Le-Bresil-pays-secoue-affaires-corruption',
+    'query' => 'https://www.la-croix.com/international/etats-unis-cuba-retour-sur-les-dates-clefs-d-un-siecle-de-tensions-20260226',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/lacroix/article?' . $params);

@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.la-croix.com",
+  "query": "https://www.la-croix.com/economie",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/lacroix/search?${params}`, {

@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.la-croix.com/Monde/Ameriques/Le-Bresil-pays-secoue-affaires-corruption",
+  "query": "https://www.la-croix.com/international/etats-unis-cuba-retour-sur-les-dates-clefs-d-un-siecle-de-tensions-20260226",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/lacroix/article?${params}`, {
